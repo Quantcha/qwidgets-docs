@@ -42,7 +42,7 @@ The same questions apply to a covered call, in the other direction: a call that 
 This lesson uses event contracts as information about an announcement. They aren't a hedge for the put, and whether to take a position in them is a separate decision.
 
 {: .tip }
-[Open the live version]({{ site.app_url }}/shared/workspace/wheel-catalyst-check): the next scheduled announcement's event contracts, a countdown to it, and a put that expires after it, on today's prices.
+[Open the live version]({{ site.app_url }}/shared/workspace/wheel-catalyst-check): event contracts on an upcoming scheduled announcement, a countdown to it, and a put that expires after it, on today's prices.
 
 ## For single stocks: earnings
 
